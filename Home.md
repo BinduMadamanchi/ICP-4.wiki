@@ -15,13 +15,13 @@
 
 **CODE SNIPPETS:**
 
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Translateactivity-java.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/Translateactivity-java.PNG?raw=true)
 
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Translateactivity2-java.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/Translateactivity2-java.PNG?raw=true)
 
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Translateactivity3-java.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/Translateactivity3-java.PNG?raw=true)
 
-![](https://github.com/BinduMadamanchi/ICP-4/blob/master/content_translate-xml.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/ICP-4/blob/master/Documentation/content_translate-xml.PNG?raw=true)
 
 
 **OUTPUT SCREENSHOTS:**
