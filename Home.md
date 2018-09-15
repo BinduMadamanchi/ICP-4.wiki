@@ -45,6 +45,10 @@ https://www.youtube.com/watch?v=BShUBuYj0K4
 
 [Link](https://www.youtube.com/watch?v=BShUBuYj0K4)
 
+**Conclusion : **
+
+Through this tutorial, i have learnt how to develop a basic android application using android studio.
+
 **References:**
 
 * Translate App (Class Tutorial)
