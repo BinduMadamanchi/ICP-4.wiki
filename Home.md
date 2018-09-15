@@ -1,0 +1,37 @@
+**NAME** : Naga Bindu Madamanchi
+
+**CLASS ID** : 32
+
+**AIM** : To develop a Translation Android app where user can login into the app, in order to convert the given text from source language to destination language.
+
+**DESCRIPTION ABOUT THIS PROJECT:**  To modify the Translate activity so that the user will be able to select any two of the available languages one as his source and the other as the target language to be translated to  and to create a logout button in translate page to navigate back the user to login page.
+
+**Tools Used : **
+
+* Android Studio
+* Java
+* XML
+
+
+**CODE SNIPPETS:**
+
+
+
+**OUTPUT SCREENSHOTS:**
+
+This is the homepage where user login into the application:
+
+Once user login to the application, he can select the destination language, and can specify the text that he wants to be converted:
+
+Here, we can see that the given text gets converted from source language to destination language:
+
+
+
+**YOUTUBE LINK :**
+
+
+
+**References:**
+
+* Translate App (Class Tutorial)
+* YouTube Spinners tutorial video.
